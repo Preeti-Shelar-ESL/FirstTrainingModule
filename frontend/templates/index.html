@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Model6.4Agent Financial Analyst UI</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <h1>Model6.4Agent Financial Analyst</h1>
+        <p>Ask the agent for client portfolio briefings, policy checks, market context, and recommendations.</p>
+        <p><a class="nav-link" href="/chat">Go to Chat Interface</a></p>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Agent Query</h2>
+        <form id="query-form">
+          <label for="prompt">Prompt</label>
+          <textarea id="prompt" rows="6" placeholder="Enter your briefing or compliance question here..."></textarea>
+          <button type="submit">Run Query</button>
+        </form>
+        <p id="status" class="status">Enter a prompt and click Run Query.</p>
+      </section>
+
+      <section class="panel results-panel">
+        <h2>Agent Output</h2>
+        <div class="output-box" id="result">The answer will appear here.</div>
+
+        <div class="tool-box">
+          <strong>Tools used:</strong>
+          <span id="tools-used">None yet</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

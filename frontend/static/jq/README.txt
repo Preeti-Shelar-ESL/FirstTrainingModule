@@ -1,0 +1,1 @@
+Place jQuery and related plugins here (vendor).

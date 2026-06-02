@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Model6.4Agent Chat</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <h1>Model6.4Agent Chat</h1>
+        <p>Interact with the financial analyst agent in a conversational chat interface.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel chat-panel">
+        <div class="chat-history" id="chat-history">
+          <div class="chat-system">Welcome to the financial analyst chat. Ask anything about client portfolios, policy guidance, or market context.</div>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+          <textarea id="chat-input" rows="4" placeholder="Type your question here..."></textarea>
+          <div class="chat-actions">
+            <button type="submit">Send</button>
+            <button type="button" id="clear-chat">Clear</button>
+          </div>
+        </form>
+
+        <p id="chat-status" class="status">Enter a question and click Send.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
